@@ -1,6 +1,6 @@
 Overview
 ========
-**Extinct Bees** lets you 
+**Extinct Bees** lets you keep bees, that produce honey and species specific items.
 
 Getting Started
 ---------------
