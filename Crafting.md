@@ -1,12 +1,17 @@
 # Normal Recipes
 ### Dissection Table
 ![](https://raw.githubusercontent.com/Jeksta/revival/master/revival/screenshots/node_disection_table.png)
+### Manual Press
+![](https://raw.githubusercontent.com/Jeksta/revival/master/revival/screenshots/node_manual_press.png)
 ### Bee Hive
 ![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/node_bee_hive.png)
 ### Empty Syringe
 ![](https://raw.githubusercontent.com/Jeksta/revival/master/revival/screenshots/item_empty_syringe.png)
 ### Crown
 ![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/item_crown.png)
+### Crank
+![](https://raw.githubusercontent.com/Jeksta/revival/master/revival/screenshots/item_crank.png)
+
 
 # Dissection Table Recipes
 ### Insect Parts
