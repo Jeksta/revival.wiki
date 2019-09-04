@@ -5,15 +5,15 @@ The dissection table is used to dissect or assemble items.
 ![](https://raw.githubusercontent.com/Jeksta/revival/master/revival/screenshots/node_disection_table.png)
 
 ## Recipes
-**Insect Parts**
-![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/item_insect_parts.png)
-**Filled Syringe**
-![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/item_filled_syringe.png)
-**Ancient Bee**
-![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/bees_ancient.gif)
-**Relic Bee**
-![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/bees_relic.gif)
-**Glacial Bee**
-![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/bees_glacial.gif)
-**Primal Bee**
-![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/bees_primal.gif)
+**Insect Parts**<br/>
+![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/item_insect_parts.png)<br/>
+**Filled Syringe**<br/>
+![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/item_filled_syringe.png)<br/>
+**Ancient Bee**<br/>
+![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/bees_ancient.gif)<br/>
+**Relic Bee**<br/>
+![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/bees_relic.gif)<br/>
+**Glacial Bee**<br/>
+![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/bees_glacial.gif)<br/>
+**Primal Bee**<br/>
+![](https://raw.githubusercontent.com/Jeksta/revival/master/extinct_bees/screenshots/bees_primal.gif)<br/>
