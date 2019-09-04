@@ -1,9 +1,5 @@
-Overview
-========
-**Extinct Bees** lets you keep bees, that produce honey and species specific items.
+## Getting Started
 
-Getting Started
----------------
 ### 1. Finding Amber Ore
 Bees are usefull little creatures that went extinct around 200 bmt, but they didn't vanish without leaving a trace.
 Some of them got trapped inside pine sap of old pine trees and in amber around the surface level or not too far buried underground.<br/>
